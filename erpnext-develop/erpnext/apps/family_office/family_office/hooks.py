@@ -1,0 +1,6 @@
+app_name = "family_office"
+app_title = "Family Office"
+app_publisher = "Your Name"
+app_description = "Family Office Custom App"
+app_email = "you@example.com"
+app_license = "MIT"

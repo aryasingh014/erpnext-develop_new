@@ -1,0 +1,49 @@
+{
+  "doctype": "DocType",
+  "name": "Approval Request",
+  "module": "Family Office",
+  "custom": 1,
+  "fields": [
+    {
+      "label": "Title",
+      "fieldname": "title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "label": "amount",
+      "fieldname": "amount",
+      "fieldtype": "Currency"
+    },
+    {
+      "label": "requester",
+      "fieldname": "requester",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "label": "status",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "options": "Draft\\nRequested\\nApproved\\nRejected",
+      "default": "Draft"
+    },
+    {
+      "label": "approver",
+      "fieldname": "approver",
+      "fieldtype": "Link",
+      "options": "User"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "permlevel": 0,
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "is_submittable": 0
+}
